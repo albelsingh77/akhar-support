@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy policy for the free offline iPhone and iPad edition of ਅਖਰ.">
+  <meta name="description" content="Privacy policy for ਅਖਰ, the free offline Gurbani study app for iPhone, iPad and Apple Watch.">
   <link rel="icon" type="image/png" sizes="1024x1024" href="akhar-icon.png">
   <link rel="apple-touch-icon" href="akhar-icon.png">
   <title>Privacy · ਅਖਰ</title>
@@ -15,7 +15,9 @@
     header, main, footer { max-width: 800px; margin-inline: auto; }
     main, footer { padding: 0 24px 36px; }
     h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; margin: 12px 0; }
-    h2 { font-size: 1.3rem; line-height: 1.3; margin-top: 2rem; }
+    h2 { font-size: 1.45rem; line-height: 1.3; margin-top: 2.6rem; }
+    h3 { font-size: 1.12rem; line-height: 1.3; margin: 1.7rem 0 0.4rem; }
+    .part { border-top: 1px solid #d9d2c3; padding-top: 0.4rem; }
     p { margin: 0.8rem 0; }
     a { color: var(--navy); text-underline-offset: 0.2em; }
     .eyebrow { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
@@ -25,50 +27,77 @@
 </head>
 <body>
   <header>
-    <p class="eyebrow">ਅਖਰ · iPhone and iPad</p>
+    <p class="eyebrow">ਅਖਰ · iPhone, iPad and Apple Watch</p>
     <h1>Privacy policy</h1>
-    <p>Last updated: 4 November 2026</p>
+    <p>Last updated: 15 November 2026</p>
   </header>
   <main>
-    <p>This policy covers the free offline iPhone and iPad edition of ਅਖਰ, published by <strong>Albel Singh</strong>. It does not describe the separate Mac prototype or any future cloud AI service.</p>
+    <p>This policy covers ਅਖਰ for iPhone, iPad and Apple Watch, published by <strong>Albel Singh</strong>. Version 3 is a new app under the same name, and the first part below is about it. Versions before 3.0 worked differently; what applied to them is kept in the second part for anyone who still has one installed.</p>
 
-    <h2>Your research stays on your device</h2>
+    <h2 class="part">Version 3.0 and later</h2>
+    <p><strong>ਅਖਰ 3 collects no data.</strong> It has no account, no advertising and no analytics, and the app makes no network requests. Reading, finding a composition, the page of a sabad, the studies, the grammar pages and the Apple Watch app all work from what is inside the app.</p>
+
+    <h3>What stays on your device</h3>
+    <p>The sabads you save, the notes you write on them, the themes you make, your decisions on grammar rules, any map you write for a composition and your settings are kept in the app's own storage on your device. The publisher does not receive them.</p>
+
+    <h3>Apple Watch</h3>
+    <p>The watch app carries the text itself, so it can find a composition without the phone. When you open a composition on your iPhone, the phone passes its lines to your watch over Apple's own link between the two devices. The watch keeps the composition you last opened and its own settings, so that the app and its watch-face block can show a line. None of this is sent to the publisher or to anyone else.</p>
+
+    <h3>Showing verses on a TV</h3>
+    <p>When you join a TV with AirPlay or a cable, the app draws its slide on that screen. The connection is made by Apple's system. The app sends the slide to the screen you chose and nowhere else.</p>
+
+    <h3>Microphone, camera, location, contacts and photos</h3>
+    <p>Version 3 does not ask for any of these.</p>
+
+    <h3>Local storage and backups</h3>
+    <p>What you save stays in the app's storage until you remove it or delete the app. Deleting the app removes its local data; offloading an app may retain its documents and data.</p>
+    <p>Apple's device backup features may include app data depending on your device and backup settings. A backup may retain a copy after you delete local data. You control those backups through Apple's settings and any computer backup tools you use. The app does not operate a cloud-sync or backup service.</p>
+
+    <h3>Notes from earlier versions</h3>
+    <p>Version 3 does not read, show or send the notebook written in earlier versions.</p>
+
+    <h2 class="part">Versions before 3.0</h2>
+    <p>If you still have a version earlier than 3.0 installed, the following applies to it. It is the policy as it stood on 4 November 2026.</p>
+
+    <h3>Your research stays on your device</h3>
     <p>Searches, word connections, occurrence counts and source reading are processed on your device using the source material included in the app. Your notebook entries are saved as local files inside the app's storage. The publisher does not receive your searches or notebook contents.</p>
     <p>This version has no account registration, cloud AI requests or advertising. Optional finger writing uses Google ML Kit, which sends technical diagnostics and usage metrics to Google as explained below. The app does not request contact lists, location or photos, and it does not use these metrics to track you for advertising.</p>
 
-    <h2>Optional voice search</h2>
+    <h3>Optional voice search</h3>
     <p>If you start voice search or Presenter listening, including Auto follow and Continuous recitation, ਅਖਰ asks for microphone permission and processes short temporary audio segments while listening. Auto follow listens until you stop it or leave Presenter. The speech model is included in the app and runs on your device. Audio segments are discarded after recognition or cancellation; recognized words are used only to find possible lines in the included SGGS text and are not saved as a search transcript. Neither audio nor recognized words are uploaded for speech recognition. You can search by typing without granting microphone access.</p>
 
-    <h2>Optional finger writing</h2>
+    <h3>Optional finger writing</h3>
     <p>Finger writing uses Google ML Kit Digital Ink Recognition. The app shows information about the feature before you enable it. Handwriting recognition runs on your device: your pen strokes and recognised writing are not uploaded to Google or the publisher. The first use downloads Google's Punjabi Gurmukhi recognition model over Wi-Fi. The downloaded model is reused for later recognition.</p>
     <p>Google ML Kit sends technical metrics to Google, including device and operating-system information, app identifier and version, a per-installation identifier, the configured recognition language, feature and model-download events, performance measurements and error diagnostics. Google uses these metrics for diagnostics, usage analytics and maintaining and improving its APIs.</p>
     <p>The publisher does not receive a copy of the ML Kit metrics. Google processes them under its <a href="https://policies.google.com/privacy">privacy policy</a>. See Google's <a href="https://developers.google.com/ml-kit/ios-data-disclosure">iOS data disclosure</a> and <a href="https://developers.google.com/ml-kit/terms#privacy">ML Kit privacy information</a> for more detail. The publisher does not set Google's retention period for these metrics.</p>
     <p>You can use typed search and local voice search without enabling finger writing. Tap the pen to turn finger writing off and return to scrolling or typing. The app does not offer a separate setting to disable ML Kit's metrics while using handwriting. Turning the feature off does not delete metrics already received by Google; Google's privacy information explains available data controls. Deleting the app removes its local app data, subject to the backup behaviour described below.</p>
 
-    <h2>Local storage and backups</h2>
+    <h3>Local storage and backups</h3>
     <p>Your saved notebook remains in the app's storage until you remove the data or delete the app. Deleting the app removes its local app data; offloading an app may retain its documents and data.</p>
     <p>Apple's device backup features may include app data depending on your device and backup settings. A backup may retain a copy after you delete local data. You control those backups through Apple's settings and any computer backup tools you use. The app does not operate a separate cloud-sync or backup service.</p>
 
-    <h2>Sharing is your choice</h2>
+    <h3>Sharing is your choice</h3>
     <p>If you choose to copy text or use a system sharing action, you decide what to send and where to send it. The receiving app or service handles that information under its own policies. ਅਖਰ does not automatically send your notebook to the publisher.</p>
 
-    <h2>Support</h2>
+    <h3>App update notices</h3>
+    <p>Starting with version 2.5.1, while the app is in use and a connection is available, ਅਖਰ occasionally checks Apple’s public App Store catalogue for a newer released version. The request contains the app’s public identifier and a store country code. It does not include your searches, recordings, recognized words, notebook contents, account information or a device identifier. Apple receives the ordinary network request, including its IP address, under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. The publisher receives no copy of the request.</p>
+    <p>The last check time, recent public version information and the version whose notice you dismissed are stored locally. A notice can be dismissed, and a later version may show a new one. Update checks do not prevent offline reading, search or on-device recognition. Tapping the update button opens Apple’s App Store.</p>
+
+    <h2 class="part">For every version</h2>
+
+    <h3>Support</h3>
     <p>If you contact the publisher for help, the publisher receives the information you choose to provide, such as your email address and message, and uses it to respond to your request. Please avoid sending private notebook material unless it is needed for the support you request. You can ask the publisher about deleting information you supplied directly.</p>
     <p>Publisher: <strong>Albel Singh</strong><br>
       Support email: <a href="mailto:albelsingh@gmail.com">albelsingh@gmail.com</a><br>
       Support website: <a href="index.html">ਅਖਰ support</a></p>
 
-    <h2>Support website hosting</h2>
+    <h3>Support website hosting</h3>
     <p>This support website is hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security purposes under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. Visiting this website is separate from the app’s offline research functions. These pages use no analytics scripts or tracking cookies added by the publisher.</p>
 
-    <h2>Apple services</h2>
-    <p>App Store downloads, device backups and any diagnostics you choose to share with Apple are managed by Apple under its policies and your settings. These are separate from the app's local research functions.</p>
+    <h3>Apple services</h3>
+    <p>App Store downloads, device backups and any diagnostics you choose to share with Apple are managed by Apple under its policies and your settings. These are separate from the app.</p>
 
-    <h2>App update notices</h2>
-    <p>Starting with version 2.5.1, while the app is in use and a connection is available, ਅਖਰ occasionally checks Apple’s public App Store catalogue for a newer released version. The request contains the app’s public identifier and a store country code. It does not include your searches, recordings, recognized words, notebook contents, account information or a device identifier. Apple receives the ordinary network request, including its IP address, under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. The publisher receives no copy of the request.</p>
-    <p>The last check time, recent public version information and the version whose notice you dismissed are stored locally. A notice can be dismissed, and a later version may show a new one. Update checks do not prevent offline reading, search or on-device recognition. Tapping the update button opens Apple’s App Store.</p>
-
-    <h2>Changes</h2>
+    <h3>Changes</h3>
     <p>The publisher will update this policy when the app's privacy practices change. A future version that sends research questions or other personal data to an AI provider would explain the change and request permission before that sharing begins. This version does not provide that service.</p>
   </main>
   <footer class="small">© 2026 Albel Singh · ਅਖਰ · <a href="index.html">Support</a></footer>

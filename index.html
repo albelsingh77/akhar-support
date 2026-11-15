@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Help and support for ਅਖਰ, the free offline source-study app for iPhone and iPad.">
+  <meta name="description" content="Support for ਅਖਰ, the free offline Gurbani study app for iPhone, iPad and Apple Watch.">
   <link rel="icon" type="image/png" sizes="1024x1024" href="akhar-icon.png">
   <link rel="apple-touch-icon" href="akhar-icon.png">
   <title>Support · ਅਖਰ</title>
@@ -31,6 +31,9 @@
     .examples li { padding-left: 0.3em; margin-block: 20px; }
     .examples li::marker { color: var(--gold); }
     .accuracy { border-left: 3px solid var(--gold); padding: 12px 20px; background: #f0eadb; }
+    h3 { font-size: 1.2rem; line-height: 1.3; margin: 34px 0 14px; }
+    .earlier { margin-top: 60px; padding-top: 34px; border-top: 2px solid var(--line); }
+    .does { max-width: 78ch; margin-bottom: 48px; }
     h2 { font-size: 1.65rem; line-height: 1.25; letter-spacing: -0.02em; margin: 0 0 22px; }
     p { margin: 0.8rem 0; }
     details { border-top: 1px solid var(--line); padding: 19px 0; }
@@ -60,20 +63,20 @@
     <div class="wrap">
       <nav aria-label="Main navigation">
         <a class="brand" href="index.html">ਅਖਰ</a>
-        <div class="navlinks"><a href="#help">Help</a><a href="#contact">Contact</a></div>
+        <div class="navlinks"><a href="#help">Help</a><a href="#earlier">Earlier versions</a><a href="#contact">Contact</a></div>
       </nav>
       <div class="hero">
         <div>
-          <p class="eyebrow">iPhone &amp; iPad · Free offline edition</p>
+          <p class="eyebrow">iPhone, iPad &amp; Apple Watch · Free and offline</p>
           <h1>Stay close to the source.</h1>
-          <p class="lead">Search Gurbani, follow recurring words and keep space for your understanding to grow.</p>
+          <p class="lead">Read Gurbani in its own words, follow a sabad through the text, and study each composition around its rahao.</p>
         </div>
         <img class="app-icon" src="akhar-icon.png" width="1024" height="1024" alt="ਅਖਰ app icon: gold Gurmukhi lettering on navy">
       </div>
     </div>
   </header>
   <main class="wrap">
-    <p class="intro">ਅਖਰ brings the SGGS source, local search, recurring-word evidence and a personal notebook together. This page supports the offline iPhone and iPad edition, published by Albel Singh.</p>
+    <p class="intro">ਅਖਰ is a study companion for Sri Guru Granth Sahib Ji, published by Albel Singh. This page supports version 3 for iPhone, iPad and Apple Watch. Help for versions before 3.0 is <a href="#earlier">further down</a>.</p>
 
     <section class="purpose" aria-labelledby="purpose-title">
       <h2 id="purpose-title">From curiosity to thoughtful study</h2>
@@ -81,6 +84,66 @@
       <p>A word encountered during reading can open deeper questions: Where else does it appear? Which words repeatedly accompany it? How does its context change? What might these passages invite me to reconsider in my own life?</p>
       <p>Following those questions requires finding references, comparing passages, checking the original source and preserving observations. ਅਖਰ brings these activities into one accessible workspace on iPhone and iPad.</p>
       <p><strong>The gap it fills is the distance between finding a passage and developing an understanding that can be examined, supported and revisited.</strong> Readers can move from a word to its occurrences, from a pattern to its supporting passages, and from an observation to a growing personal glossary. The source remains close at hand throughout.</p>
+      <p class="accuracy">The app’s current connections are <strong>patterns for investigation</strong>: occurrence counts and nearby words provide evidence, while grammatical and interpretive conclusions remain the reader’s work.</p>
+    </section>
+
+    <section class="does" aria-labelledby="does-title">
+      <h2 id="does-title">What version 3 does</h2>
+      <ul class="examples">
+        <li><strong>Read.</strong> The whole text, 1,430 ang, by raag and composition, with the rahao of each composition marked.</li>
+        <li><strong>Follow a sabad.</strong> Touch any sabad to see the forms it takes, the sabads that keep its company, and every line it stands in.</li>
+        <li><strong>Study a composition.</strong> A detail page for every composition, seventy written studies that read each verse towards the rahao, and room to write your own map.</li>
+        <li><strong>Grammar from the text.</strong> Rules tested against the text, each with its count and its exceptions, and course lessons with every example opened in the text.</li>
+        <li><strong>Show it.</strong> Verses on a TV over AirPlay, with the phone as the controller.</li>
+        <li><strong>On Apple Watch.</strong> A line on your wrist, the rahao with the whole verse, and finding a composition by first letters.</li>
+      </ul>
+      <p>Everything is on the device. The app is free and works offline.</p>
+    </section>
+
+    <section id="help" aria-labelledby="help-title">
+      <h2 id="help-title">Help with version 3</h2>
+      <details open>
+        <summary>How do I find a composition?</summary>
+        <p>Type a few words of a line, or only the first letters of its words, in the box at the top. You can type in Gurmukhi (the <span lang="pa">ੳ</span> key beside the box opens a Gurmukhi keyboard) or in Roman letters, or give an ang number. <strong lang="pa">ਪੜ੍ਹੋ</strong> at the bottom lists the text by raag and composition.</p>
+      </details>
+      <details>
+        <summary>What do I see when I touch a sabad?</summary>
+        <p>Its page: the forms it takes, the sabads that keep its company, and every line it stands in, with its meaning from Sri Guru Granth Kosh. Where one of the written studies covers a composition, the sabad also shows the sense it takes there. You can keep the sabad in <strong lang="pa">ਮੇਰਾ ਕੋਸ਼</strong> and write your own note on it.</p>
+      </details>
+      <details>
+        <summary>What is <span lang="pa">ਵੇਰਵਾ</span>?</summary>
+        <p>The detail page of a composition, opened from the reader. It is counted from the text: the rahao and the sabads of it that come again, how the composition is built, the sabads it uses most, and the compositions nearest to it. Seventy compositions also have a written study that reads each verse towards the rahao, and you can write your own map of how each verse answers it.</p>
+      </details>
+      <details>
+        <summary>What is under <span lang="pa">ਵਿਆਕਰਨ</span>?</summary>
+        <p>Rules of Gurbani grammar tested against the text, each with its count and its exceptions, and forty lessons condensed from the Gurbani Viakaran course of Giani Amritpal Singh Ludhiana, with every example opened in the text. In the reader, <strong lang="pa">ਰੰਗ</strong> colours each sabad by its ending.</p>
+      </details>
+      <details>
+        <summary>How do I show verses on a TV?</summary>
+        <p>Join the TV or AirPlay receiver with Control Centre › Screen Mirroring, open a composition, and touch <strong>AirPlay</strong>. The TV shows the rahao across the top and the chosen verse in the centre, and the phone stays in your hand as the controller.</p>
+      </details>
+      <details>
+        <summary>How does the Apple Watch app work?</summary>
+        <p>Open a composition on the phone and the watch shows a line of it. Touch the screen to change between one line and the rahao with the whole verse. Swipe left, or turn the crown, for the next line. Swipe up for a Gurmukhi keyboard and touch the first letters of the words of a line to find a composition; the watch carries the text, so this works without the phone. A block for the watch face keeps a line in view through the day.</p>
+      </details>
+      <details>
+        <summary>Does the app need the internet?</summary>
+        <p>No. Version 3 makes no network requests. It has no account, no advertising and no analytics. See the <a href="privacy-policy.html">privacy policy</a>.</p>
+      </details>
+      <details>
+        <summary>Where are my notes from an earlier version?</summary>
+        <p>Version 3 is a new app under the same name. Voice search, the original-PDF view and the notebook of earlier versions are not in it, and notes written in earlier versions are not shown. If you want a copy of your notebook, use <strong>Export notebook</strong> in the earlier version before you update.</p>
+      </details>
+      <details>
+        <summary>I noticed a mistake in the text or in a count.</summary>
+        <p>Please write to the publisher with the ang, the line, and a short description of what you expected. The text is the standard text of the Shabad OS database.</p>
+      </details>
+    </section>
+
+    <section class="earlier" id="earlier" aria-labelledby="earlier-title">
+      <h2 id="earlier-title">Versions before 3.0</h2>
+      <p>If you still have a version earlier than 3.0 installed, this part is for you. It is the help as it stood before version 3.</p>
+      <h3>Examples from earlier versions</h3>
       <p>Practical examples of its value include:</p>
       <ul class="examples">
         <li><strong>Preparing a study-group discussion.</strong> A teacher exploring <strong><span lang="pa">ਗੁਰਮੁਖਿ</span> and <span lang="pa">ਮਨਮੁਖਿ</span></strong> can compare the words and inspect passages containing both. With exact spelling and the same-source-line setting, the current index returns <strong>24 contributing passages</strong>. These provide concrete material for discussion, with context available for every example.</li>
@@ -90,11 +153,7 @@
         <li><strong>Exploring a relationship between separated words.</strong> Two words can be searched within a line, adjoining lines or an inferred whole shabad, making connections easier to investigate even when the words do not form a consecutive phrase.</li>
       </ul>
       <p>Its living glossary gives this research continuity: observations, source evidence, open questions and reflections on daily life can grow together. The app is free, works offline and keeps personal notes on the device.</p>
-      <p class="accuracy">The app’s current connections are <strong>patterns for investigation</strong>: occurrence counts and nearby words provide evidence, while grammatical and interpretive conclusions remain the reader’s work.</p>
-    </section>
-
-    <section id="help" aria-labelledby="help-title">
-      <h2 id="help-title">Help with your research</h2>
+      <h3>Help with your research</h3>
       <details open>
         <summary>How do I search in Gurmukhi?</summary>
         <p>Type Gurmukhi directly, or type or paste the original PDF's font-encoded text and see Gurmukhi as you type: for example, <code>siq nwmu</code> is read as <span lang="pa">ਸਤਿ ਨਾਮੁ</span>. Search options let you choose exact words or phrases, or allow spelling variants.</p>
@@ -125,7 +184,7 @@
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact Albel Singh</h2>
-      <p>For help, corrections or feedback, email the publisher. Include your app version and iPhone or iPad model when reporting a technical problem. Please leave out private notebook material unless it is needed to explain the issue.</p>
+      <p>For help, corrections or feedback, email the publisher. Include your app version and your iPhone, iPad or Apple Watch model when reporting a technical problem. Please leave out private notes unless they are needed to explain the issue.</p>
       <a class="email" href="mailto:albelsingh@gmail.com">albelsingh@gmail.com</a>
       <p class="small">Read the <a href="privacy-policy.html">privacy policy</a> for details about local storage, backups, sharing and support messages.</p>
     </section>
